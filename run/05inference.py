@@ -200,5 +200,5 @@ def predict_image(image_path):
 # RUN
 # ======================================================
 if __name__ == "__main__":
-    image_path = r"P:\New\tamperedimage\image\sp1.jpg"
+    image_path = r"P:\Minor_Defence\Custom_CNN\image\au3.jpg"
     predict_image(image_path)
