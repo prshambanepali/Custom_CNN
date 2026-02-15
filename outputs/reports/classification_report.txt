@@ -1,0 +1,11 @@
+                    precision    recall  f1-score   support
+
+         authentic     0.9997    0.9976    0.9987      3361
+         copy_move     0.5111    0.4575    0.4828      1860
+       enhancement     0.5083    0.4285    0.4650      1860
+removal_inpainting     0.6142    0.6478    0.6306      1860
+          splicing     0.7127    0.8629    0.7806      1860
+
+          accuracy                         0.7232     10801
+         macro avg     0.6692    0.6789    0.6715     10801
+      weighted avg     0.7151    0.7232    0.7170     10801
